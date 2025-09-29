@@ -1,0 +1,105 @@
+export default function Contact() {
+  return (
+    <div className="max-w-4xl mx-auto">
+      <h2 className="text-xl sm:text-2xl font-bold text-tBlue mb-4 sm:mb-6">// Find me on :</h2>
+      
+      <div className="max-w-2xl">
+        <div className="space-y-4">
+          <div className="flex items-center gap-4 p-4 border border-gray-600 rounded-lg hover:border-tBlue transition-colors">
+            <span className="text-tBlue">📧</span>
+            <div>
+              <p className="text-tWhiteSec font-medium">Email</p>
+              <a href="mailto:amithkuppili@gmail.com" className="text-gray-400 hover:text-tBlue transition-colors">
+                amithkuppili@gmail.com
+              </a>
+            </div>
+          </div>
+          
+          <div className="flex items-center gap-4 p-4 border border-gray-600 rounded-lg hover:border-tBlue transition-colors">
+            <span className="text-tBlue">📱</span>
+            <div>
+              <p className="text-tWhiteSec font-medium">Phone</p>
+              <a href="tel:+918179223135" className="text-gray-400 hover:text-tBlue transition-colors">
+                +91-8179223135
+              </a>
+            </div>
+          </div>
+          
+          <div className="flex items-center gap-4 p-4 border border-gray-600 rounded-lg hover:border-tBlue transition-colors">
+            <span className="text-tBlue">💼</span>
+            <div>
+              <p className="text-tWhiteSec font-medium">LinkedIn</p>
+              <a href="https://www.linkedin.com/in/k-amith-91162b349/" className="text-gray-400 hover:text-tBlue transition-colors">
+                @k-amith-91162b349
+              </a>
+            </div>
+          </div>
+          
+          <div className="flex items-center gap-4 p-4 border border-gray-600 rounded-lg hover:border-tBlue transition-colors">
+            <span className="text-tBlue">🐙</span>
+            <div>
+              <p className="text-tWhiteSec font-medium">GitHub</p>
+              <a href="https://github.com/Amith-kuppili" className="text-gray-400 hover:text-tBlue transition-colors">
+                @Amith-kuppili
+              </a>
+            </div>
+          </div>
+          
+          <div className="flex items-center gap-4 p-4 border border-gray-600 rounded-lg hover:border-tBlue transition-colors">
+            <span className="text-tBlue">🌐</span>
+            <div>
+              <p className="text-tWhiteSec font-medium">Portfolio</p>
+              <a href="https://linkedin.com/in/k-amith-91162b349" className="text-gray-400 hover:text-tBlue transition-colors">
+                linkedin.com/in/k-amith-91162b349
+              </a>
+            </div>
+          </div>
+          
+          <div className="flex items-center gap-4 p-4 border border-gray-600 rounded-lg hover:border-tBlue transition-colors">
+            <span className="text-tBlue">💻</span>
+            <div>
+              <p className="text-tWhiteSec font-medium">LeetCode</p>
+              <p className="text-gray-400">
+                150+ Problems Solved
+              </p>
+            </div>
+          </div>
+
+          <div className="flex items-center gap-4 p-4 border border-gray-600 rounded-lg hover:border-tBlue transition-colors">
+            <span className="text-tBlue">📸</span>
+            <div>
+              <p className="text-tWhiteSec font-medium">Instagram</p>
+              <a href="https://instagram.com/amith_rockzz" className="text-gray-400 hover:text-tBlue transition-colors">
+                @amith_rockzz
+              </a>
+            </div>
+          </div>
+          
+          <div className="flex items-center gap-4 p-4 border border-gray-600 rounded-lg hover:border-tBlue transition-colors">
+            <span className="text-tBlue">🎓</span>
+            <div>
+              <p className="text-tWhiteSec font-medium">Education</p>
+              <p className="text-gray-400 text-sm">
+                B.Tech ECE - Raghu Institute of Technology
+              </p>
+            </div>
+          </div>
+        </div>
+        
+        <div className="mt-8 p-6 border border-gray-600 rounded-lg">
+          <h3 className="text-lg font-semibold text-tWhiteSec mb-4">Let's Connect!</h3>
+          <p className="text-gray-400 text-sm leading-relaxed">
+            I'm always excited to discuss new opportunities, collaborate on innovative projects, 
+            or simply chat about the latest in technology and development. As a passionate 
+            Electronics & Communication Engineering student with expertise in Full Stack Development, 
+            AI/ML, and IoT, I'm eager to connect with fellow developers and industry professionals.
+          </p>
+          <p className="text-gray-400 text-sm leading-relaxed mt-3">
+            Feel free to reach out through any of the channels above. I'm fluent in English, 
+            Hindi, and Telugu, so we can communicate in whatever language you're most comfortable with!
+          </p>
+        </div>
+      </div>
+    </div>
+  );
+}
