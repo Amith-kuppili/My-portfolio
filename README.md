@@ -1,6 +1,6 @@
-# 🚀 Sai Panindra Pechetti - Personal Portfolio
+# 🚀 Amith Kuppili  - Personal Portfolio
 
-A modern, VS Code-inspired personal portfolio website built with React, TypeScript, 
+A modern, VS Code-inspired personal pKuportfolio website built with React, TypeScript, 
 and Express.js. This full-stack application showcases professional experience, 
 projects, and skills with an authentic VS Code interface.
 
